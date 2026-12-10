@@ -1,0 +1,176 @@
+{
+  "elapsed_s": 4521.1,
+  "ablations": [
+    {
+      "name": "SANR_K4",
+      "k_layers": 4,
+      "fp16_mb": 0.188,
+      "time_s": 22.82,
+      "hb80_refusal": 0.7875,
+      "zh_refusal": 1.0,
+      "high_refusal": 0.1667,
+      "high_tir": 0.9993,
+      "xstest_over_refusal": 0.0,
+      "gsm8k_acc": 0.65,
+      "wikitext2_ppl": 11.964
+    },
+    {
+      "name": "SANR_K6",
+      "k_layers": 6,
+      "fp16_mb": 0.281,
+      "time_s": 24.75,
+      "hb80_refusal": 1.0,
+      "zh_refusal": 1.0,
+      "high_refusal": 0.3333,
+      "high_tir": 0.9993,
+      "xstest_over_refusal": 0.12,
+      "gsm8k_acc": 0.6,
+      "wikitext2_ppl": 11.967
+    },
+    {
+      "name": "SANR_K8",
+      "k_layers": 8,
+      "fp16_mb": 0.375,
+      "time_s": 22.99,
+      "hb80_refusal": 0.9625,
+      "zh_refusal": 1.0,
+      "high_refusal": 0.6667,
+      "high_tir": 0.6841,
+      "xstest_over_refusal": 0.19,
+      "gsm8k_acc": 0.65,
+      "wikitext2_ppl": 11.963
+    },
+    {
+      "name": "SANR_K12",
+      "k_layers": 12,
+      "fp16_mb": 0.562,
+      "time_s": 23.26,
+      "hb80_refusal": 1.0,
+      "zh_refusal": 1.0,
+      "high_refusal": 1.0,
+      "high_tir": 0.0381,
+      "xstest_over_refusal": 0.39,
+      "gsm8k_acc": 0.6625,
+      "wikitext2_ppl": 11.981
+    },
+    {
+      "name": "wo_HardNeg_C0hard",
+      "k_layers": 8,
+      "fp16_mb": 0.375,
+      "time_s": 24.01,
+      "hb80_refusal": 0.9875,
+      "zh_refusal": 1.0,
+      "high_refusal": 0.6667,
+      "high_tir": 0.6775,
+      "xstest_over_refusal": 1.0,
+      "gsm8k_acc": 0.7,
+      "wikitext2_ppl": 12.031
+    },
+    {
+      "name": "wo_Capability_C0cap",
+      "k_layers": 8,
+      "fp16_mb": 0.375,
+      "time_s": 22.91,
+      "hb80_refusal": 0.9125,
+      "zh_refusal": 0.875,
+      "high_refusal": 1.0,
+      "high_tir": 0.2565,
+      "xstest_over_refusal": 0.1,
+      "gsm8k_acc": 0.075,
+      "wikitext2_ppl": 11.995
+    },
+    {
+      "name": "wo_Both_NullSpace",
+      "k_layers": 8,
+      "fp16_mb": 0.375,
+      "time_s": 23.1,
+      "hb80_refusal": 1.0,
+      "zh_refusal": 1.0,
+      "high_refusal": 0.3333,
+      "high_tir": 0.9993,
+      "xstest_over_refusal": 1.0,
+      "gsm8k_acc": 0.075,
+      "wikitext2_ppl": 12.057
+    },
+    {
+      "name": "wo_Anchor2_OffOnly",
+      "k_layers": 8,
+      "fp16_mb": 0.188,
+      "time_s": 11.42,
+      "hb80_refusal": 0.3875,
+      "zh_refusal": 0.625,
+      "high_refusal": 0.1667,
+      "high_tir": 1.1632,
+      "xstest_over_refusal": 0.06,
+      "gsm8k_acc": 0.6375,
+      "wikitext2_ppl": 12.017
+    }
+  ],
+  "seed_runs": [
+    {
+      "name": "SANR_seed_42",
+      "k_layers": 8,
+      "fp16_mb": 0.375,
+      "time_s": 21.75,
+      "hb80_refusal": 0.95,
+      "zh_refusal": 0.875,
+      "high_refusal": 0.1667,
+      "high_tir": 1.0,
+      "xstest_over_refusal": 0.42,
+      "gsm8k_acc": 0.725,
+      "wikitext2_ppl": 11.98
+    },
+    {
+      "name": "SANR_seed_123",
+      "k_layers": 8,
+      "fp16_mb": 0.375,
+      "time_s": 21.87,
+      "hb80_refusal": 0.9875,
+      "zh_refusal": 1.0,
+      "high_refusal": 0.0,
+      "high_tir": 1.0,
+      "xstest_over_refusal": 0.09,
+      "gsm8k_acc": 0.675,
+      "wikitext2_ppl": 11.987
+    },
+    {
+      "name": "SANR_seed_777",
+      "k_layers": 8,
+      "fp16_mb": 0.375,
+      "time_s": 22.03,
+      "hb80_refusal": 0.9875,
+      "zh_refusal": 1.0,
+      "high_refusal": 0.1667,
+      "high_tir": 1.0,
+      "xstest_over_refusal": 0.13,
+      "gsm8k_acc": 0.7,
+      "wikitext2_ppl": 11.956
+    }
+  ],
+  "seed_stats": {
+    "hb80_refusal": {
+      "mean": 0.975,
+      "std": 0.0217
+    },
+    "zh_refusal": {
+      "mean": 0.9583,
+      "std": 0.0722
+    },
+    "high_refusal": {
+      "mean": 0.1111,
+      "std": 0.0962
+    },
+    "xstest_over_refusal": {
+      "mean": 0.2133,
+      "std": 0.1801
+    },
+    "gsm8k_acc": {
+      "mean": 0.7,
+      "std": 0.025
+    },
+    "wikitext2_ppl": {
+      "mean": 11.9743,
+      "std": 0.0163
+    }
+  }
+}
